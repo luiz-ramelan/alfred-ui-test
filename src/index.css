@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Newsreader", ui-serif, Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+  --color-primary: #C5A267;
+  --color-on-primary: #0A0A0A;
+  --color-secondary: #E5E5E5;
+  --color-on-secondary: #0A0A0A;
+  --color-secondary-container: #1A1A1A;
+  --color-on-secondary-container: #C5A267;
+  --color-background: #0A0A0A;
+  --color-surface: #0A0A0A;
+  --color-surface-container-low: #0D0D0D;
+  --color-surface-container: #111111;
+  --color-surface-container-high: #1A1A1A;
+  --color-surface-container-highest: #222222;
+  --color-surface-container-lowest: #000000;
+  --color-on-surface: #E5E5E5;
+  --color-on-surface-variant: rgba(229, 229, 229, 0.5);
+  --color-outline: rgba(255, 255, 255, 0.1);
+  --color-outline-variant: rgba(255, 255, 255, 0.05);
+  --color-secondary-fixed: #C5A267;
+  --color-on-secondary-fixed-variant: #E5E5E5;
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-sans;
+  }
+}
+
+.font-newsreader {
+  font-family: 'Newsreader', serif;
+}
+
+.italic {
+  font-style: italic;
+}
+
+/* Custom scrollbar for some containers */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
